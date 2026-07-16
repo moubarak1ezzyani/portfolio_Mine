@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-dominant: #0A0A0F;
+  --color-structural: #14141F;
+  --color-accent: #8B5CF6;
+  --color-high-contrast: #E4E4E7;
+
+  --color-background: var(--color-dominant);
+  --color-foreground: var(--color-high-contrast);
+
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains-mono);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  /* Faint dot grid micro-texture */
+  background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 20px 20px;
+  background-attachment: fixed;
+}
