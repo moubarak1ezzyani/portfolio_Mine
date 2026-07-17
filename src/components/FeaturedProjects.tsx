@@ -34,7 +34,13 @@ export function ProjectCard({ title, description, techStack, githubUrl, external
         </div>
         
         <h3 className="text-xl font-bold font-mono text-gray-200 mb-3 group-hover:text-[var(--color-accent)] transition-colors">
-          {title}
+          {githubUrl ? (
+            <a href={githubUrl} target="_blank" rel="noopener noreferrer">
+              {title}
+            </a>
+          ) : (
+            title
+          )}
         </h3>
         
         <p className="text-sm text-gray-400 leading-relaxed mb-6">
@@ -54,38 +60,51 @@ export function ProjectCard({ title, description, techStack, githubUrl, external
 const projects: ProjectProps[] = [
   {
     title: "Facial Emotion API",
-    description: "REST API classifying facial emotions for UX startups. Provides fast inference for real-time analysis.",
-    techStack: ["FastAPI", "Python", "PostgreSQL", "TensorFlow", "OpenCV"],
+    description: "is a REST API that helps UX startups measure user reactions by automatically classifying facial emotions from uploaded images.",
+    techStack: ["FastAPI", "Python", "PostgreSQL", "TensorFlow", "GitHub Actions", "OpenCV"],
+    githubUrl: "https://github.com/moubarak1ezzyani/Facial-Emotion-API.git"
   },
   {
     title: "Hybrid-Analyzer",
-    description: "Platform automating article analysis with zero-shot classification & Generative AI.",
-    techStack: ["Next.js", "FastAPI", "Python", "Hugging Face", "Gemini API"],
+    description: "is a fullstack platform that helps media monitoring agencies automate article analysis by chaining zero-shot classification and generative AI synthesis.",
+    techStack: ["FastAPI", "Next.js", "Python", "TypeScript", "PostgreSQL", "Hugging Face API", "Google Gemini API", "Docker"],
+    githubUrl: "https://github.com/moubarak1ezzyani/Hybrid-AI-Orchestrator-API.git"
   },
   {
     title: "RetentionAI",
-    description: "HR app predicting resignation probabilities and generating retention plans.",
-    techStack: ["Next.js", "FastAPI", "Scikit-learn", "PostgreSQL"],
+    description: "is a fullstack application that helps HR managers mitigate employee turnover by predicting resignation probabilities and automatically generating personalized retention action plans.",
+    techStack: ["FastAPI", "Next.js", "Python", "TypeScript", "PostgreSQL", "Scikit-learn", "Hugging Face API", "Docker"],
+    githubUrl: "https://github.com/moubarak1ezzyani/Retention-AI-API.git"
   },
   {
     title: "Smart LogiTrack",
-    description: "Predictive logistics platform using distributed ETL & ML for trip durations.",
-    techStack: ["PySpark", "Airflow", "FastAPI", "PostgreSQL"],
+    description: "is a predictive logistics platform that helps urban transport startups to improve arrival time visibility by utilizing a distributed ETL pipeline and machine learning to estimate trip durations.",
+    techStack: ["Python", "FastAPI", "PySpark", "Airflow", "PostgreSQL", "SQLAlchemy", "Docker"],
+    githubUrl: "https://github.com/moubarak1ezzyani/Smart-LogiTrack.git"
   },
   {
-    title: "RAG-IT-Support",
-    description: "Intelligent RAG querying vectorized PDFs for IT Support Assistance.",
-    techStack: ["LangChain", "ChromaDB", "MLflow", "Kubernetes"],
+    title: "RAG-IT-Support-Assistant",
+    description: "is an intelligent RAG assistant that helps IT technicians to quickly resolve incidents and answer FAQs by querying vectorized PDF documentation through a secure API.",
+    techStack: ["Python", "FastAPI", "LangChain", "ChromaDB", "PostgreSQL", "MLflow", "Kubernetes", "GitHub Actions"],
+    githubUrl: "https://github.com/moubarak1ezzyani/RAG-IT-Support-Assistant.git"
+  },
+  {
+    title: "NLP-Ticket-Classification-MLOps",
+    description: "is a batch MLOps pipeline that helps IT support teams to automate ticket routing by classifying customer emails using NLP embeddings and vector search.",
+    techStack: ["Python", "Hugging Face", "ChromaDB", "Evidently AI", "Kubernetes", "Prometheus", "Grafana", "GitHub Actions"],
+    githubUrl: "https://github.com/moubarak1ezzyani/NLP-Ticket-Classification-MLOps.git"
+  },
+  {
+    title: "HR-Pulse",
+    description: "is an end-to-end MLOps pipeline that helps recruiters evaluate market competitiveness by automatically extracting skills from raw job descriptions and predicting salary ranges using NLP.",
+    techStack: ["Python", "FastAPI", "Next.js", "Azure AI", "Azure SQL", "Terraform", "Docker", "OpenTelemetry"],
+    githubUrl: "https://github.com/moubarak1ezzyani/HR-Pulse-Azure-MLOps-.git"
   },
   {
     title: "Career Pathfinder AI",
-    description: "Interview prep platform matching CVs and tracking facial emotions in real-time.",
-    techStack: ["Next.js", "Qwen 2.5", "OpenCV", "TensorFlow"],
-  },
-  {
-    title: "HR-Pulse & NLP MLOps",
-    description: "End-to-end MLOps pipelines for HR-Pulse & NLP-Ticket-Classification.",
-    techStack: ["Azure AI", "Terraform", "Prometheus", "Grafana"],
+    description: "is an AI-powered platform that helps job seekers to prepare for interviews by matching CVs to job descriptions, generating simulated technical questions, and tracking real-time facial emotions.",
+    techStack: ["Python", "FastAPI", "Next.js", "PostgreSQL", "Qwen 2.5", "OpenCV", "TensorFlow", "Docker"],
+    githubUrl: "https://github.com/moubarak1ezzyani/Career-Pathfinder-AI.git"
   }
 ];
 

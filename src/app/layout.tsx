@@ -15,6 +15,9 @@ const jetBrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Moubarak EZZYANI | Software Engineer & AI Engineer",
   description: "Portfolio of Moubarak EZZYANI. Crafting high-performing intelligent systems and clean, scalable code.",
+  icons: {
+    icon: '/logo-tab.png',
+  },
 };
 
 export default function RootLayout({
